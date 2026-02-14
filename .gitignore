@@ -1,0 +1,12 @@
+.env
+/node_modules/
+/dist/
+.keys
+/out/
+/cache/
+.pnpm-store/
+
+pnpm-lock.yaml
+
+.vscode/
+.DS_Store
